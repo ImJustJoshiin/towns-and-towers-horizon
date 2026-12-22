@@ -1,0 +1,17 @@
+id = "towns_and_towers_horizon"
+name = "Towns and Towers (Horizon loader)"
+version = "1.13.13"
+description = "Loads the original, unmodified Towns and Towers 1.13.13 jar as world generation data on Horizon: new villages, pillager outposts and ships. Contains none of the mod's files. Not made or endorsed by its authors."
+authors = ["ImJustJoshiin (loader manifest)"]
+license = "MIT"
+credits = "Towns and Towers by Kubek, Biban_Auriu and Cristelknight999, CC-BY-NC-ND-4.0, https://modrinth.com/mod/towns-and-towers"
+homepage = "https://modrinth.com/mod/towns-and-towers"
+api = "0.2"
+side = "server"
+capabilities = ["registries"]
+
+[[jar]]
+id = "t_and_t"
+version = "1.13.13"
+sha512 = "bd0469d23a80d1bbbb0a3696b3c1a62f90cc5ad16e4cc58fe9e0e08e7453c3015ff7619b1d429106a034279b46fe909a0962b6dc9e970920f717fc518d9e292d"
+take = ["data/kaisyn", "data/towns_and_towers", "data/minecraft/tags"]
